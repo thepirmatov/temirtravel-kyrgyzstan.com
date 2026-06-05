@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Temir Travel — authentic tours in Kyrgyzstan. Trekking, jeep safaris, horse riding, cultural tours. Family-run agency based in Bishkek.">
+  <link rel="shortcut icon" href="./src/images/header/logo.png" type="image/png">
+  <title>Temir Travel — Kyrgyzstan Tours</title>
+  <link rel="stylesheet" href="./src/css/swiper-bundle.min.css">
+  <link rel="stylesheet" href="./src/css/main.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar" id="navbar">
+  <div class="container">
+    <a href="./index.html" class="navbar-logo">
+      <img src="./src/images/header/temirLogo.png" alt="Temir Travel">
+    </a>
+    <nav class="navbar-menu" id="navbarMenu">
+      <a href="./index.html" class="nav-link">Home</a>
+      <a href="#tours" class="nav-link">Tours</a>
+      <a href="#about-kyrgyzstan" class="nav-link">Kyrgyzstan</a>
+      <a href="./pages/gallery.html" class="nav-link">Gallery</a>
+      <a href="#about-us" class="nav-link">About Us</a>
+      <a href="#reviews" class="nav-link">Reviews</a>
+      <a href="#contact" class="nav-link nav-cta">Book a Tour</a>
+    </nav>
+    <div class="navbar-overlay" id="navbarOverlay"></div>
+    <button class="navbar-toggle" id="navbarToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="swiper hero-swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="./src/images/hero/hero_bg.JPG" alt="Kyrgyzstan mountains" loading="eager">
+        </div>
+        <div class="swiper-slide">
+          <img src="./src/images/hero/hero-bg1.jpg" alt="Kyrgyz landscapes" loading="lazy">
+        </div>
+        <div class="swiper-slide">
+          <img src="./src/images/hero/hero_bg2.JPG" alt="Nomadic culture" loading="lazy">
+        </div>
+        <div class="swiper-slide">
+          <img src="./src/images/hero/hero_bg3.jpg" alt="Tien Shan mountains" loading="lazy">
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="hero-eyebrow">Temir Travel &mdash; Kyrgyzstan</span>
+      <h1 class="hero-title">Discover the Heart<br>of Central Asia</h1>
+      <p class="hero-subtitle">Authentic adventures through Kyrgyzstan's mountains, alpine lakes, and living nomadic culture — guided by locals who call it home.</p>
+      <div class="hero-actions">
+        <a href="#tours" class="btn btn-primary">Explore Our Tours</a>
+        <button class="btn btn-ghost" id="watchVideoBtn">
+          <i class="fa-solid fa-play"></i> Watch the Film
+        </button>
+      </div>
+    </div>
+    <a href="#stats" class="hero-scroll" aria-label="Scroll down">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- Video Modal -->
+  <div class="video-modal" id="videoModal" role="dialog" aria-modal="true">
+    <div class="video-modal-inner">
+      <iframe id="videoIframe" src="" title="Kyrgyzstan travel film" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen></iframe>
+    </div>
+    <button class="video-modal-close" id="videoModalClose" aria-label="Close video">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+  </div>
+
+  <!-- Stats -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">5+</span>
+          <span class="stat-label">Years of Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">1,000+</span>
+          <span class="stat-label">Happy Travelers</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">5</span>
+          <span class="stat-label">Unique Tour Types</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Local Expert Guides</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tours -->
+  <section class="tours-section" id="tours">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Experiences</span>
+        <h2 class="section-title">Our Tours</h2>
+        <p class="section-subtitle">Carefully crafted itineraries designed to immerse you in the authentic spirit of Kyrgyzstan — from silk road history to high-altitude adventure.</p>
+      </div>
+      <div class="tours-grid">
+
+        <article class="tour-card">
+          <div class="tour-card-image">
+            <img src="./src/images/slider/culture.jpg" alt="Culture Tour" loading="lazy">
+            <div class="tour-card-overlay">
+              <a href="./tours/culture.html" class="btn btn-white">View Tour</a>
+            </div>
+          </div>
+          <div class="tour-card-body">
+            <div class="tour-card-meta">
+              <span class="tour-badge"><i class="fa-regular fa-calendar"></i> 7 Days</span>
+              <span class="tour-price">From $1,000</span>
+            </div>
+            <h3 class="tour-card-title">Culture Tour</h3>
+            <p class="tour-card-desc">Trace the ancient Silk Road through Bishkek, Issyk-Kul lake, Tash Rabat caravanserai, and Son-Kul. Live with nomadic families in traditional yurts.</p>
+            <a href="./tours/culture.html" class="tour-card-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="tour-card">
+          <div class="tour-card-image">
+            <img src="./src/images/slider/jeeps.jpg" alt="Jeep Tour" loading="lazy">
+            <div class="tour-card-overlay">
+              <a href="./tours/jeep.html" class="btn btn-white">View Tour</a>
+            </div>
+          </div>
+          <div class="tour-card-body">
+            <div class="tour-card-meta">
+              <span class="tour-badge"><i class="fa-regular fa-calendar"></i> 9 Days</span>
+              <span class="tour-price">From $900</span>
+            </div>
+            <h3 class="tour-card-title">Jeep Tour</h3>
+            <p class="tour-card-desc">A 4WD safari across Kyrgyzstan's most dramatic terrain — from the 3,586m Too-Ashuu pass to the shores of Issyk-Kul and the Tosor pass at 4,020m.</p>
+            <a href="./tours/jeep.html" class="tour-card-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="tour-card">
+          <div class="tour-card-image">
+            <img src="./src/images/slider/trekking.JPG" alt="Trekking Tour" loading="lazy">
+            <div class="tour-card-overlay">
+              <a href="./tours/trekking.html" class="btn btn-white">View Tour</a>
+            </div>
+          </div>
+          <div class="tour-card-body">
+            <div class="tour-card-meta">
+              <span class="tour-badge"><i class="fa-regular fa-calendar"></i> 9 Days</span>
+              <span class="tour-price">From $1,200</span>
+            </div>
+            <h3 class="tour-card-title">Trekking Tour</h3>
+            <p class="tour-card-desc">Multi-day trek through Ala-Archa, the Grand Canyon of Kyrgyzstan, and the Konorchek canyons. Camp under the vast Central Asian sky.</p>
+            <a href="./tours/trekking.html" class="tour-card-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="tour-card">
+          <div class="tour-card-image">
+            <img src="./src/images/slider/horse.jpg" alt="Horse Riding Tour" loading="lazy">
+            <div class="tour-card-overlay">
+              <a href="./tours/horse.html" class="btn btn-white">View Tour</a>
+            </div>
+          </div>
+          <div class="tour-card-body">
+            <div class="tour-card-meta">
+              <span class="tour-badge"><i class="fa-regular fa-calendar"></i> 6 Days</span>
+              <span class="tour-price">From $1,300</span>
+            </div>
+            <h3 class="tour-card-title">Horse Riding Tour</h3>
+            <p class="tour-card-desc">Ride through high summer pastures from Kochkor to Son-Kul lake at 3,016m — the most nomadic way to experience Kyrgyzstan.</p>
+            <a href="./tours/horse.html" class="tour-card-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="tour-card">
+          <div class="tour-card-image">
+            <img src="./src/images/tours-images/3-day.jpeg" alt="3-Day Tour" loading="lazy">
+            <div class="tour-card-overlay">
+              <a href="./tours/day.html" class="btn btn-white">View Tour</a>
+            </div>
+          </div>
+          <div class="tour-card-body">
+            <div class="tour-card-meta">
+              <span class="tour-badge"><i class="fa-regular fa-calendar"></i> 3 Days</span>
+              <span class="tour-price">From $400</span>
+            </div>
+            <h3 class="tour-card-title">3-Day Tour</h3>
+            <p class="tour-card-desc">The perfect introduction to Kyrgyzstan. Bishkek city tour, Ala-Archa national park hiking, and the Burana Tower — ideal for short stays.</p>
+            <a href="./tours/day.html" class="tour-card-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- About Kyrgyzstan -->
+  <section class="about-kyrgyzstan" id="about-kyrgyzstan">
+    <div class="container">
+      <div class="about-kyr-header">
+        <span class="section-eyebrow">The Destination</span>
+        <h2 class="section-title">About Kyrgyzstan</h2>
+      </div>
+
+      <div class="about-row">
+        <div class="about-image">
+          <img src="./src/images/about/kyrgyzstan.jpeg" alt="Kyrgyzstan landscape" loading="lazy">
+        </div>
+        <div class="about-text-block">
+          <h3><a href="https://en.wikipedia.org/wiki/Kyrgyzstan" target="_blank" rel="noopener">Kyrgyzstan</a></h3>
+          <p>Nestled in the heart of Central Asia, Kyrgyzstan is a hidden gem bordered by Kazakhstan, China, Tajikistan, and Uzbekistan. With over 90% of its territory above 1,500 metres, it offers staggering mountain scenery, pristine alpine lakes, and a living nomadic culture that has endured for centuries. From towering Tien Shan peaks to flower-filled jailoos (summer pastures), every landscape tells a story.</p>
+        </div>
+      </div>
+
+      <div class="about-row reverse">
+        <div class="about-image">
+          <img src="./src/images/about/bishkek.jpg" alt="Bishkek capital city" loading="lazy">
+        </div>
+        <div class="about-text-block">
+          <h3><a href="https://en.wikipedia.org/wiki/Bishkek" target="_blank" rel="noopener">Bishkek</a></h3>
+          <p>Bishkek, the vibrant capital, sits at 750–900 metres in the Chu River valley beneath the spectacular Ala-Too mountains. A city of leafy boulevards and open-air cafés, it blends Soviet-era grandeur with a youthful, modern energy. It's the perfect gateway for exploring the rest of the country — and fascinating in its own right.</p>
+        </div>
+      </div>
+
+      <div class="about-row">
+        <div class="about-image">
+          <img src="./src/images/about/Manas.jpg" alt="Epic of Manas" loading="lazy">
+        </div>
+        <div class="about-text-block">
+          <h3><a href="https://en.wikipedia.org/wiki/Epic_of_Manas" target="_blank" rel="noopener">The Legend of Manas</a></h3>
+          <p>The Epic of Manas is the soul of Kyrgyz identity — an oral poem over 3,000 years old and twenty times longer than the Iliad and Odyssey combined. It chronicles the hero Manas and his battles for the Kyrgyz people's freedom and homeland. Hearing a manaschi (bard) perform it in a yurt under the stars is one of the most unforgettable experiences in Central Asia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section class="about-us" id="about-us">
+    <div class="about-us-bg">
+      <img src="./src/images/aboutUs/aboutUs-bg.JPG" alt="Kyrgyz mountains">
+    </div>
+    <div class="container">
+      <div class="about-us-content">
+        <span class="section-eyebrow">Our Story</span>
+        <h2 class="section-title">Temir Travel</h2>
+        <p class="about-us-text">
+          We are a family-run travel agency born from a genuine love of Kyrgyzstan and the people who live here. After five years of guiding travellers through the mountains and valleys of Kyrgyzstan and southern Kazakhstan, we turned our passion into Temir Travel — a company built on the belief that travel should be authentic, sustainable, and deeply connected to local communities.
+          <br><br>
+          Every tour we run is designed with care. We work with local guides, local drivers, and local families — because we believe the best way to experience a place is through the people who call it home. Whether you're a first-time visitor or a seasoned adventurer, we'll make sure you feel safe, comfortable, and genuinely welcomed.
+        </p>
+        <p class="about-us-signature">— The Temir Travel Family</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">The People</span>
+        <h2 class="section-title">Meet Our Team</h2>
+        <p class="section-subtitle">Local experts, passionate guides, and friendly faces — the people who will make your Kyrgyzstan experience unforgettable.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="./src/images/aboutUs/FIMG2.jpg" alt="Aziza Orozbekova" loading="lazy">
+          </div>
+          <div class="team-name">Aziza Orozbekova</div>
+          <div class="team-role">Manager</div>
+        </div>
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="./src/images/aboutUs/FIMG4.jpg" alt="Barktabassov Zhyrgalbek" loading="lazy">
+          </div>
+          <div class="team-name">Barktabassov Zhyrgalbek</div>
+          <div class="team-role">Senior Guide</div>
+        </div>
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="./src/images/aboutUs/Askhat.jpg" alt="Askhat" loading="lazy">
+          </div>
+          <div class="team-name">Askhat</div>
+          <div class="team-role">Russian Speaking Guide</div>
+        </div>
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="./src/images/aboutUs/FIMG1.jpeg" alt="Kamchybek Janshilik uulu" loading="lazy">
+          </div>
+          <div class="team-name">Kamchybek Janshilik uulu</div>
+          <div class="team-role">English Speaking Guide</div>
+        </div>
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="./src/images/aboutUs/FIMG5.jpg" alt="Abdurakhim Ysaev" loading="lazy">
+          </div>
+          <div class="team-name">Abdurakhim Ysaev</div>
+          <div class="team-role">English Speaking Guide</div>
+        </div>
+        <div class="team-card">
+          <div class="team-photo">
+            <img src="./src/images/aboutUs/staff5.jpg" alt="Nogoibayev Arsen" loading="lazy">
+          </div>
+          <div class="team-name">Nogoibayev Arsen</div>
+          <div class="team-role">English Speaking Guide</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Testimonials</span>
+        <h2 class="section-title">What Our Guests Say</h2>
+      </div>
+      <div class="swiper reviews-swiper">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-photo">
+                <img src="./pages/src/images/gallery/gallery (21).jpg" alt="Jack and Emily Smith" loading="lazy">
+              </div>
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="review-text">"Incredibly exhilarating jeep tour through the Tian Shan mountains. The rugged landscapes and towering peaks were awe-inspiring, and the guides' expertise in organising jeep tours in mountainous terrain was evident throughout. Highly recommend Temir Travel for anyone seeking an unforgettable expedition in Kyrgyzstan."</p>
+              <div class="review-author">Jack &amp; Emily Smith</div>
+              <div class="review-origin">Australia</div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-photo">
+                <img src="./src/images/reviews/reviews-1.jfif" alt="Sivan Akunis" loading="lazy">
+              </div>
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="review-text">"An exceptional trip from start to finish. From savouring the delicious local cuisine to being guided by true professionals, every moment was unforgettable. Temir Travel gave us a genuinely enriching experience of Kyrgyzstan's culture and nature."</p>
+              <div class="review-author">Sivan Akunis</div>
+              <div class="review-origin">Tel Aviv, Israel</div>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="review-card">
+              <div class="review-photo">
+                <img src="./src/images/reviews/Ivan.jpeg" alt="Ivan Mei Ling" loading="lazy">
+              </div>
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="review-text">"Absolutely stunning horse riding tour through Kyrgyzstan's mountains. The landscapes were simply mesmerising and exploring them on horseback was a dream. Our guide was incredibly knowledgeable and ensured our safety while sharing insightful stories about the region. Unforgettable."</p>
+              <div class="review-author">Ivan Mei Ling</div>
+              <div class="review-origin">Hong Kong</div>
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <h2 class="contact-info-title">Ready to Explore Kyrgyzstan?</h2>
+          <p class="contact-info-text">Send us a message and we'll get back to you within 24 hours. We'll help you find the perfect tour — whether you have a specific itinerary in mind or need guidance on where to start.</p>
+          <div class="contact-detail-list">
+            <div class="contact-detail">
+              <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <div class="contact-detail-label">Email</div>
+                <a href="mailto:temirtravel2024@gmail.com" class="contact-detail-value">temirtravel2024@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <div class="contact-detail-label">Phone &amp; WhatsApp</div>
+                <a href="tel:+996555228817" class="contact-detail-value">+996 555 228 817</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <div class="contact-detail-label">Location</div>
+                <span class="contact-detail-value">Bishkek, Kyrgyzstan</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-social-links">
+            <a href="https://www.facebook.com/temir.travel.kg/" class="contact-social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/temir.travel.kg" class="contact-social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/996555228817" class="contact-social-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.youtube.com/@ecotriptravelagency1343" class="contact-social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <h3 class="contact-form-title">Send Us a Message</h3>
+          <!--
+            FORMSPREE SETUP:
+            1. Go to https://formspree.io and create a free account
+            2. Create a new form and copy your form ID
+            3. Replace YOUR_FORM_ID in the action URL below
+            Free tier: 50 submissions/month. All submissions go to temirtravel2024@gmail.com
+          -->
+          <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <input type="hidden" name="_subject" value="New inquiry from Temir Travel website">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label" for="contact-name">Full Name</label>
+                <input class="form-control" type="text" id="contact-name" name="name" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contact-email">Email</label>
+                <input class="form-control" type="email" id="contact-email" name="email" placeholder="your@email.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-phone">Phone / WhatsApp</label>
+              <input class="form-control" type="tel" id="contact-phone" name="phone" placeholder="+1 234 567 890">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-tour">Interested Tour</label>
+              <select class="form-control" id="contact-tour" name="tour">
+                <option value="" disabled selected>Select a tour (optional)</option>
+                <option value="Culture Tour">Culture Tour — 7 Days</option>
+                <option value="Jeep Tour">Jeep Tour — 9 Days</option>
+                <option value="Trekking Tour">Trekking Tour — 9 Days</option>
+                <option value="Horse Riding Tour">Horse Riding Tour — 6 Days</option>
+                <option value="3-Day Tour">3-Day Tour</option>
+                <option value="Custom">I'd like a custom tour</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact-message">Message</label>
+              <textarea class="form-control" id="contact-message" name="message" placeholder="Tell us about your trip — dates, group size, interests…"></textarea>
+            </div>
+            <button type="submit" class="form-submit">Send Message</button>
+            <div id="formMessage" class="form-message"></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="./src/images/header/temirLogo.png" alt="Temir Travel" class="footer-logo-img">
+        <p class="footer-tagline">Family-run travel agency bringing authentic Kyrgyz adventures to explorers worldwide since 2019.</p>
+      </div>
+      <div>
+        <h4 class="footer-col-title">Tours</h4>
+        <ul class="footer-links">
+          <li><a href="./tours/culture.html" class="footer-link">Culture Tour</a></li>
+          <li><a href="./tours/jeep.html" class="footer-link">Jeep Tour</a></li>
+          <li><a href="./tours/trekking.html" class="footer-link">Trekking Tour</a></li>
+          <li><a href="./tours/horse.html" class="footer-link">Horse Riding Tour</a></li>
+          <li><a href="./tours/day.html" class="footer-link">3-Day Tour</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-col-title">Contact</h4>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <a href="mailto:temirtravel2024@gmail.com" class="footer-link">temirtravel2024@gmail.com</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <a href="tel:+996555228817" class="footer-link">+996 555 228 817</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-brands fa-whatsapp"></i>
+          <a href="https://wa.me/996555228817" class="footer-link">WhatsApp Chat</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-col-title">Follow Us</h4>
+        <div class="footer-social-links">
+          <a href="https://www.facebook.com/temir.travel.kg/" class="footer-social-link" aria-label="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com/temir.travel.kg" class="footer-social-link" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.youtube.com/@ecotriptravelagency1343" class="footer-social-link" aria-label="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="https://www.tripadvisor.ru/Profile/temirbolot" class="footer-social-link" aria-label="TripAdvisor">
+            <svg style="width:1em;height:1em;fill:currentColor;vertical-align:middle" viewBox="0 0 1316 1024" xmlns="http://www.w3.org/2000/svg"><path d="M372.004571 569.709714c0 29.696-23.990857 53.723429-53.138285 53.723429a53.650286 53.650286 0 0 1-53.723429-53.723429 53.394286 53.394286 0 1 1 106.861714 0z m659.419429-0.548571c0 29.696-23.990857 53.723429-53.723429 53.723428s-53.723429-23.990857-53.723428-53.723428 23.990857-53.138286 53.723428-53.138286 53.723429 23.442286 53.723429 53.138286z m-594.285714 0.548571a110.738286 110.738286 0 0 0-110.299429-110.299428 110.372571 110.372571 0 0 0-110.299428 110.299428 110.006857 110.006857 0 0 0 110.299428 110.299429 110.372571 110.372571 0 0 0 110.299429-110.299429z m658.870857-0.548571a110.372571 110.372571 0 0 0-110.299429-110.299429 110.738286 110.738286 0 0 0-110.299428 110.299429 110.372571 110.372571 0 0 0 110.299428 110.299428 110.006857 110.006857 0 0 0 110.299429-110.299428z m-610.304 0.548571c0 87.990857-70.838857 159.414857-158.866286 159.414857s-159.414857-71.424-159.414857-159.414857c0-87.442286 71.424-158.866286 159.414857-158.866285s158.866286 71.424 158.866286 158.866285z m659.456-0.548571a159.012571 159.012571 0 0 1-159.414857 158.866286 158.866286 158.866286 0 0 1 0-317.732572 158.976 158.976 0 0 1 159.414857 158.866286z m-550.875429 1.682286A264.118857 264.118857 0 0 0 330.276571 306.834286c-145.152 0-263.424 118.272-263.424 264.009143s118.272 264.009143 263.424 264.009142a264.118857 264.118857 0 0 0 264.009143-264.009142z m381.732572-327.424c-94.281143-41.142857-200.557714-63.414857-317.696-63.414858s-233.728 22.272-327.424 62.866286c181.138286 0.585143 327.424 146.870857 327.424 328.009143a327.314286 327.314286 0 0 1 317.696-327.424z m273.700571 327.424c0-145.700571-117.723429-264.009143-263.424-264.009143s-264.009143 118.272-264.009143 264.009143 118.272 264.009143 264.009143 264.009142 263.424-118.272 263.424-264.009142z m-151.990857-323.401143H1316.571429c-34.304 40.009143-59.428571 93.696-65.718858 130.852571a326.253714 326.253714 0 0 1 62.866286 192.585143c0 181.138286-146.870857 327.424-327.424 327.424a326.473143 326.473143 0 0 1-254.281143-120.576s-26.843429 32-73.728 102.290286c-8.009143-16.566857-48.566857-74.276571-73.142857-102.838857a326.473143 326.473143 0 0 1-254.866286 121.161142c-180.553143 0-327.424-146.285714-327.424-327.424 0-72.009143 23.442286-138.276571 62.866286-192.585142C59.428571 341.174857 34.304 287.488 0 247.478857h208.566857C320.585143 172.617143 483.437714 125.769143 658.285714 125.769143s327.424 46.848 439.442286 121.709714z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="footer-bottom">
+      <span>&copy; 2025 Temir Travel. All rights reserved.</span>
+      <span>Bishkek, Kyrgyzstan</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Buttons -->
+<a href="https://wa.me/996555228817" class="whatsapp-float" aria-label="Chat on WhatsApp" target="_blank" rel="noopener">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<script src="./src/js/swiper-bundle.min.js"></script>
+<script src="https://kit.fontawesome.com/99d91a2e97.js" crossorigin="anonymous"></script>
+<script src="./src/js/main.js"></script>
+</body>
+</html>

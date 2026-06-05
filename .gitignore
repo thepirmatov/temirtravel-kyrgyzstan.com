@@ -1,0 +1,12 @@
+# IDE
+.idea/
+
+# Claude Code config
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Old PHP backend (replaced by Formspree)
+index.php
