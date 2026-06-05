@@ -152,8 +152,9 @@
     <button class="tour-modal-close" id="tourModalClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
     <h3 class="tour-modal-title">Book the Horse Riding Tour</h3>
     <p class="tour-modal-sub">Send us your details and we'll get back to you within 24 hours.</p>
-    <form id="tourBookingForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-      <input type="hidden" name="_subject" value="Booking enquiry: Horse Riding Tour">
+    <form id="tourBookingForm" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="6fe2ce89-e46c-4474-8cd6-1100f9dc778d">
+      <input type="hidden" name="subject" value="Booking enquiry: Horse Riding Tour">
       <input type="hidden" name="tour" value="Horse Riding Tour — 6 Days from $1,300">
       <div class="form-group"><label class="form-label" for="book-name">Full Name</label><input class="form-control" type="text" id="book-name" name="name" placeholder="Your name" required></div>
       <div class="form-row">
